@@ -7,6 +7,11 @@
 2. adicionar as tgs iniciais do html ou escrever html:5 se preferir 
 
 exemplo:
+
+
+
+
+
 `<!DOCTYPE html>`
 `<html lang="en">`
 `<head>`
