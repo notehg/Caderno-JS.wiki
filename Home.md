@@ -199,7 +199,7 @@ exemplo:
 
 
 
-`<button type="button" id="time">texto do botão</button> `
+  <button type="button" id="time" onclick="time()">texto do botão</button> 
       
 
 
