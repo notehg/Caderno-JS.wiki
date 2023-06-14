@@ -262,14 +262,14 @@ exemplo:
 
 
 
-<body>
+`<body>`
 
 
 
-<button type="button" onclick="time()">clique para exibir data atual</button>
+`<button type="button" onclick="time()">clique para exibir data atual</button>`
 
 
 
      
 
-</body>
+`</body>`
