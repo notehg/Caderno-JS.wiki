@@ -257,7 +257,7 @@ exemplo:
 
 Essa função tem o mesmo efeito da anterior mudando o fato de o código ser menor e  ele estar presente em um arquivo separado. 
 
-6.agora falta apenas linkara função com o botão no codigo html
+7.agora falta apenas linkara função com o botão no codigo html
 exemplo:
 
 
